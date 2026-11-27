@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-telugucalendar-in is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
+Telugu Calendar provides a comprehensive online Panchangam and calendar service for Telugu-speaking users, offering daily, weekly, and monthly Hindu calendar details, festival dates, auspicious timings, and spiritual content such as mantras and prayers. The platform includes tools for calculating tithi, rahu kalam, muhurtham, and more, serving individuals seeking traditional guidance for personal and religious events.
 
-**Areas:** Company
+**Areas:** Telugu · Calendar · Panchangam · Hindu · Astrology
 
 ## Telugu Calendar on APIs.io
 
@@ -91,18 +91,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 3.1** — minimal · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 4.8** — minimal · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 30.4 |
+| Discoverability | 48.2 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
 | Access clarity | 8.5 |
 
-**Agent readiness 4.1** — human-only
+**Agent readiness 3.1** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -118,7 +118,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | signal |
+| Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -128,9 +128,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
 **Regulatory alignment 3.9** — Horizontal (data, software, accessibility, platform)
 
